@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sahara",
+    "name": "Sahara",
+    "site": "Grand Erg Oriental",
+    "region": "Algeria / Tunisia",
+    "lat": 31.25,
+    "lon": 7.5
+  },
+  {
+    "id": "arabian",
+    "name": "Arabian",
+    "site": "Rub’ al Khali",
+    "region": "Arabian Peninsula",
+    "lat": 20.25,
+    "lon": 50.55
+  },
+  {
+    "id": "namib",
+    "name": "Namib",
+    "site": "Sossusvlei",
+    "region": "Namibia",
+    "lat": -24.73,
+    "lon": 15.29
+  },
+  {
+    "id": "atacama",
+    "name": "Atacama",
+    "site": "Salar de Atacama region",
+    "region": "Chile",
+    "lat": -23.86,
+    "lon": -69.1
+  },
+  {
+    "id": "gobi",
+    "name": "Gobi",
+    "site": "Khongoryn Els region",
+    "region": "Mongolia",
+    "lat": 43.75,
+    "lon": 102.25
+  },
+  {
+    "id": "mojave",
+    "name": "Mojave",
+    "site": "Death Valley region",
+    "region": "United States",
+    "lat": 36.24,
+    "lon": -116.82
+  }
+]
